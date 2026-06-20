@@ -18,12 +18,12 @@ const CONFIG = {
     photoCapture: "enable",
 
     // 🔗 EXAM LINKS
-    examLink: "https://gemini.google.com/share/184ef15bcf1f",
+    examLink: "https://gemini.google.com/share/e94cafa64422",
 
     // 🗓️ SCHEDULE (Format: YYYY-MM-DDTHH:MM:SS)
     // Make sure to use military time (24-hour format)
-    startDateTime: "2026-06-28T14:00:00",
-    endDateTime: "2026-06-28T16:00:00",
+    startDateTime: "2026-07-26T09:00:00",
+    endDateTime: "2026-07-26T11:00:00",
 
     // ⏳ DURATION (in minutes)
     examDurationMinutes: 120,
@@ -31,6 +31,6 @@ const CONFIG = {
     // 📝 DISPLAY DETAILS (These appear on the screen)
     examName: "Engineering Eligibility Examination",
     examCode: "EEE002",
-    examDateText: "28 June 2026",
-    examTimeText: "02:00 PM to 04:00 PM"
+    examDateText: "26 July 2026",
+    examTimeText: "09:00 AM to 11:00 AM"
 };
