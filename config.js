@@ -18,7 +18,7 @@ const CONFIG = {
     photoCapture: "enable",
 
     // 🔗 EXAM LINKS
-    examLink: "https://gemini.google.com/share/e94cafa64422",
+    examLink: "https://gemini.google.com/share/b8355d5230b3?skid=7fe7e049-e173-409c-a278-ec4de95cf011",
 
     // 🗓️ SCHEDULE (Format: YYYY-MM-DDTHH:MM:SS)
     // Make sure to use military time (24-hour format)
